@@ -21,7 +21,7 @@
         {
             "@id": "./",
             "@type": "Dataset",
-            "datePublished": "2026-10-16T10:21:41.564377",
+            "datePublished": "2026-11-03T15:15:37.577188",
             "hasPart": [
                 {
                     "@id": "Gene-based-Pathogen-Identification.ga"
@@ -78,7 +78,7 @@
                 "@id": "#galaxy"
             },
             "url": "https://github.com/iwc-workflows/gene-based-pathogen-identification",
-            "version": "0.2"
+            "version": "0.3"
         },
         {
             "@id": "#galaxy",
